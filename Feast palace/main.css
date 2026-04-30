@@ -1,0 +1,63 @@
+
+    
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Jost", sans-serif;
+    font-size: 15px;
+    background-color: #978876;
+    
+}
+
+.menu-m {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu-m h2 {
+  font-size: 20px;
+  color: #003049;
+  margin-bottom: 10px;
+}
+
+.menu-subtitle {
+  font-size: 1rem;
+  color: #b13c3c;
+  margin-bottom: 30px;
+}
+
+.m-table {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+ 
+}
+
+.m-table td,
+.m-table th {
+  padding: 15px;
+  border-bottom: 1px solid whitesmoke;
+  text-align: left;
+}
+
+.m-table td:last-child {
+  text-align: right;
+  font-weight: bold;
+  color: #1b1616;
+}
+
+
+.category-row th {
+  font-size: 1.2rem;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.breakfast th,
+.drinks th,
+.soups th,
+.main-course th {
+  background-color:#ce4b8c;
+}

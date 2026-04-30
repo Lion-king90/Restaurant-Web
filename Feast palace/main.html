@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link href="link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.png" />
+    <link href="./main.css" rel="stylesheet">
+
+    <title class="text-[#003049]">Feast Palace</title>
+  </head>
+
+    <!---navigation menu-->
+    <header>
+      <div
+        class="navbar bg-base-100 px-[60px] fixed top-0 z-50 shadow-md text-[#003049]"
+      >
+        <div class="navbar-start">
+          <a class="text-2xl font-bold">Feast Palace</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <nav>
+            <ul class="menu menu-horizontal px-1">
+              <li><a href="#home" class="hover:text-yellow-500">Home</a></li>           
+              <li><a href="#menu" class="hover:text-yellow-500">Menu</a></li>
+              <li><a href="#about" class="hover:text-yellow-500">About</a></li>
+              <li><a href="#contacts"class="hover:text-yellow-500">Contact Us</a></li>
+              <li><a href="#gallery" class="hover:text-yellow-500">Gallery</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="navbar-end">
+          <a
+            href="#order Now"
+            class="button btn bg-[orangered] text-[white] border rounded-lg"
+            >Order Now</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!--Hero section-->
+    <main>
+      <section id="home">
+        <div
+        class="hero min-h-screen bg-cover"
+        style="background-image: url('./images/interior.jpg')"
+        >
+          <div class="hero-content text-neutral-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-6xl font-bold md:text-6xl mb-4">
+              Welcome to <span class="text-orange-500"> Feast Palace</span>
+              </h1>
+              <p>
+              Delicious foods, great company, and a cozy ambience.
+              </p>
+              <button class="button btn bg-[orangered] text-[white] mt-5 border border-[orangered] rounded-lg ">
+              <a href="#menu">Explore our Menu</a>
+              </button>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Menu Section -->
+<section id="menu" class="menu-m text-[#003049] text-center p-[60px_20px]">
+  <h2 class="font-semibold text-lg ">Menu</h2>
+  <p class="para text-[#003049] ">Crafted with passion and precision</p>
+
+  <table class="m-table">
+    <tr class="category-row breakfast">
+      <th colspan="2">Breakfast Specials</th>
+    </tr>
+    <tr>
+      <td>Becon, Cheese Sandwich</td>
+      <td>UGX 15,000</td>
+    </tr>
+    <tr>
+      <td>Fluffy warm Waffles</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr>
+      <td>The Rolex,<br>
+      Ugandan special omelete
+    </td>
+      <td>UGX 25,000</td>
+    </tr>
+    <tr>
+      <td>American Pancakes</td>
+      <td>UGX 15,000</td>
+    </tr>
+    <tr class="category-row soups">
+      <th colspan="2">Soups</th>
+    </tr>
+    <tr>
+      <td>Pumpkin Soup</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr>
+      <td>Mushroom Soup</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr>
+      <td>Chicken Noodle soup</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr>
+      <td>Tomato Soup</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr class="category-row main-course">
+      <th colspan="2">Main Course</th>
+    </tr>
+    <tr>
+      <td>Mongolian Beef</td>
+      <td>UGX 40,000</td>
+    </tr>
+    <tr>
+      <td>Nyama Choma</td>
+      <td>UGX 45,000</td>
+    </tr>
+    <tr>
+      <td>Jamacian jerk Chicken</td>
+      <td>UGX 40,000</td>
+    </tr>
+    <tr>
+      <td>Whole grilled fish</td>
+      <td>UGX 50,000</td>
+    </tr>
+    <tr>
+      <td>Lamb chops</td>
+      <td>UGX 50,000</td>
+    </tr>
+    <tr>
+      <td>Beef Pilwo</td>
+      <td>UGX 35,000</td>
+    </tr>
+    <tr>
+      <td>Burger bite</td>
+      <td>UGX 20,000</td>
+    </tr>
+    <tr>
+      <td>Chicken curry</td>
+      <td>UGX 25,000</td>
+    </tr>
+    <tr class="category-row drinks">
+      <th colspan="2">Drinks and Beverages</th>
+    </tr>
+    <tr>
+      <td>Passion Juice</td>
+      <td>UGX 11,000</td>
+    </tr>
+    <tr>
+      <td>Mango Juice</td>
+      <td>UGX 11,000</td>
+    </tr>
+    <tr>
+      <td>Cocktail Juice</td>
+      <td>UGX 11,000</td>
+    </tr>
+    <tr>
+      <td>Fruity Boosters</td>
+      <td>UGX 15,000</td>
+    </tr>
+    <tr>
+      <td>Hot Chocolate</td>
+      <td>UGX 15,000</td>
+    </tr>
+    <tr>
+      <td>Mocha</td>
+      <td>UGX 15,000</td>
+    </tr>
+    <tr>
+      <td>Cappuccino</td>
+      <td>UGX 15,000</td>
+    </tr><tr>
+      <td>Coffee</td>
+      <td>UGX 15,000</td>
+    </tr>
+  </table>
+</section>
+
+    <!--Signature Dishes-->
+    <h1 id="order Now" class="mb-5 text-5xl text-[#003049] text-center font-bold pt-[30px]">
+      Signature Dishes
+    </h1>
+
+    <p class="text-center text-[#003049]">
+      Each plate is a masterpiece, showcasing the finest ingredients and culinary artistry that defines Feast Palace.
+    </p>
+
+    <section class="flex flex-wrap gap-2 text-[#003049] mt-10 pl-10">
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/mongolian beef.jpg"
+            alt="Mongolian Beef"
+          />
+        </figure>
+
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">Mongolian Beef</h2>
+
+          <p>
+            Tender strips of beef stir-fried with vibrant vegetables in a savory
+            Mongolian sauce, served over steamed rice. A perfect balance of
+            sweet and savory flavors that will transport your taste buds to the
+            heart of Mongolia.
+          </p>
+
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 40,000
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/UgaRoll.jpg"
+            alt="UgaRoll"
+          />
+        </figure>
+
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">UgaRoll</h2>
+          <p>
+            A delightful twist on the classic roll, filled with a savory blend of
+            spiced ground beef, sautéed onions, and a hint of garlic. Wrapped in
+            a soft, fluffy dough and baked to golden perfection, this Ugandan
+            Roll is a comforting and flavorful treat that captures the essence of
+            our rich culinary heritage.
+          </p>
+
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 25,000
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/nyama-choma.jpg"
+            alt="Nyama Choma"
+          />
+        </figure>
+
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">Nyama Choma</h2>
+          <p>
+            Nyama Choma features succulent, marinated
+            meat (often goat or beef) grilled to perfection over an open flame.
+            Served with a side of tangy kachumbari salad and a dollop of spicy
+            chili sauce, it's a flavorful and hearty meal that celebrates the
+            rich culinary traditions of the region.
+          </p>
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 45,000
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/jamacian jerk Chicken.jpg"
+            alt="Jamaican Jerk Chicken"
+          />
+        </figure>
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">Jamacian Jerk Chicken</h2>
+          <p>
+            A tantalizing dish featuring tender chicken marinated in a blend of
+            aromatic spices, including allspice, thyme, and Scotch bonnet peppers.
+            Grilled to perfection, this Jamaican Jerk Chicken is bursting with
+            bold flavors and a hint of smoky heat, making it a must-try for any
+            lover of vibrant and spicy cuisine.
+          </p>
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 40,000
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/grilled-fish.jpg"
+            alt="Whole grilled Fish with Ugandan Spices"
+          />
+        </figure>
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">
+            Whole grilled Fish with Ugandan Spices
+          </h2>
+          <p>
+          A delicious and nutritious dish featuring fresh,
+          whole grilled fish seasoned with authentic Ugandan spices.
+          Served with a side of steamed rice and a refreshing tomato-based sauce,
+          it's a flavorful and satisfying meal that showcases the best of Ugandan cuisine.
+          </p>
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 50,000
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 w-96 shadow-sm mr-8">
+        <figure>
+          <img
+            src="./images/lamb chops.jpg"
+            alt="Lamb Chops"
+          />
+        </figure>
+        <div class="card-body bg-[#FFF8EC]">
+          <h2 class="card-title">
+            Lamb Chops
+          </h2>
+          <p>
+            Succulent lamb chops marinated in a blend of fragrant herbs and spices,
+            then grilled to perfection. Served with a side of creamy mashed potatoes
+            and a drizzle of rich red wine sauce, this dish is a true indulgence for meat lovers
+            seeking a hearty and flavorful meal.
+          <div class="card-actions justify-start">
+            <p class="text-end text-lg text-[#4B2E2B] font-semibold">
+              UGX 50,000
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--About Section-->
+    <section id="about" class="about text-[#003049] pt-[30px]">
+      <div class="px-6 min-h-screen">
+          <div>
+            <h2 class="text-5xl font-bold text-center">About Us</h2>
+            <p class="text-center text-2xl">
+              Feast Palace offers a premier dining experience defined by culinary excellence and sophisticated hospitality. 
+              We take pride in creating an atmosphere where exceptional food and professional service come together seamlessly.
+            </p>
+            <h3 class="text-3xl font-bold mt-8 mb-5">
+             Our Commitment
+            </h3>
+            <p class="text-2xl">
+              We are dedicated to maintaining the highest standards in every dish we serve and every guest we welcome.
+              Feast Palace is the ideal setting for business dinners, special celebrations, and discerning diners.
+            </p>
+            <h3 class="text-3xl font-bold mt-10 mb-5">Our Standards</h3>
+            <ul class="text-2xl space-y-3">
+              <li><span class="font-bold">Expert Chefs:</span> Highly skilled culinary professionals.</li>
+              <li><span class="font-bold">Premium Quality:</span> Only the finest seasonal ingredients.</li>
+              <li><span class="font-bold">Refined Ambiance:</span> An elegant and comfortable environment.</li>
+              <li><span class="font-bold">Attentive Service:</span> Dedicated to a seamless guest experience.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+      <!--Gallery-->
+    <section>
+      <h1
+        id="gallery"
+        class="mb-5 text-5xl font-bold flex justify-center pt-[30px] text-[#003049]"
+      >
+        Our Gallery
+      </h1>
+<div class="carousel grid grid-cols-4 gap-4 px-10">
+  <div class="carousel-item">
+    <img 
+      src="./images/interior2.jpg"
+      class="rounded-lg"
+    >
+  </div>
+  <div class="carousel-item">
+    <img  
+      src="./images/interior3.webp"
+      class="rounded-lg" 
+    >
+  </div>
+  <div class="carousel-item">
+    <img
+      src="./images/interior.jpg"
+      class="rounded-lg" 
+    >
+  </div>
+  <div class="carousel-item">
+    <img
+      src="./images/interior4.jpg"
+      class="rounded-lg"
+    >
+    </div>
+  </div>
+</div>
+</section>
+</body>    
+<footer class="h-50 mt-10 text-[#003049]">
+<section id="contacts" class="min-h-screen bg-[#978876]">
+      <h1 class="text-4xl font-bold text-center mb-10">
+      Contact Us
+      </h1>
+  <div class="container pl-10 pr-10 flex flex-col md:flex-row justify-between">
+    <div>
+      <h4 class="mt-20 text-3xl">
+      <strong>LOCATIONS</strong>
+      </h4>
+      <ul class="text-2xl">
+        <li>Kampala</li>
+        <li>Jinja</li>
+        <li>Entebbe</li>
+        <li>Gulu</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="mt-20 text-3xl">
+        <strong>CONTACT US</strong>
+      </h4>
+      <ul class="text-2xl">
+        <li>Phone: +256 123 456 789</li>
+        <li>Email: info@feastpalace.co.ug</li>
+      </ul>
+    </div>
+  </div>
+  <p class=" text-blue col mt-10 font-bold text-center">
+  Feast Palace - Where Every Bite is a Celebration!
+  </p>
+  <p class="mt-30 col font-bold text-center">
+   © Copyright 2026 - All right reserved
+  </p> 
+</section> 
+</footer>
+</html>
